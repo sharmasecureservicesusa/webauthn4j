@@ -1,15 +1,6 @@
 name: Push CI
 
-on:
-  push:
-    tags:
-      - '*'
-    branches:
-      - '*'
-  schedule:
-    # everyday 11AM (UTC)
-    - cron: '* 9 * * *'
-
+on: workflow_dispatch
 jobs:
   build:
     name: Build
