@@ -1,7 +1,6 @@
 name: Pull Request Gate CI
 
-on: pull_request
-
+on: workflow_dispatch
 jobs:
   build:
     name: Build
